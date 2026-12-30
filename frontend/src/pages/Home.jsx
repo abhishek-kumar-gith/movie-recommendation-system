@@ -1,90 +1,210 @@
-import { useEffect, useState } from 'react';
-import { Clapperboard, Film, Sparkles } from 'lucide-react';
-import { getHealthStatus } from '../services/api.js';
+import { useEffect, useMemo, useState } from 'react';
+import { ArrowRight, Sparkles } from 'lucide-react';
+import { motion } from 'framer-motion';
+import { Link } from 'react-router-dom';
+import { useAuth } from '../context/AuthContext.jsx';
+import { selectFeaturedMovies } from '../utils/homeMovies.js';
+import AuthenticatedHomeSections from '../components/AuthenticatedHomeSections.jsx';
+import CinematicHero from '../components/CinematicHero.jsx';
+import ErrorMessage from '../components/ErrorMessage.jsx';
+import MovieCarousel from '../components/MovieCarousel.jsx';
+import MovieThumbnailStrip from '../components/MovieThumbnailStrip.jsx';
+import SectionHeading from '../components/SectionHeading.jsx';
+import { getGenres, getHealthStatus, getMovies, getPersonalizedRecommendations } from '../services/api.js';
 
 export default function Home() {
-  const [connection, setConnection] = useState({
-    state: 'loading',
-    message: 'Checking backend connection',
-  });
+  const { user, loading: authLoading, personalizationVersion } = useAuth();
+  const [topMovies, setTopMovies] = useState([]);
+  const [newMovies, setNewMovies] = useState([]);
+  const [personalizedMovies, setPersonalizedMovies] = useState([]);
+  const [genres, setGenres] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState('');
+  const [connection, setConnection] = useState('checking');
+  const [refreshKey, setRefreshKey] = useState(0);
+  const [heroIndex, setHeroIndex] = useState(0);
+  const [heroPaused, setHeroPaused] = useState(false);
 
   useEffect(() => {
     const controller = new AbortController();
+    setLoading(true);
+    Promise.all([
+      getMovies({ limit: 12, sort: 'rating_desc' }, controller.signal),
+      getMovies({ limit: 12, sort: 'year_desc' }, controller.signal),
+      getGenres(controller.signal),
+    ])
+      .then(([topRated, recent, availableGenres]) => {
+        setTopMovies(topRated.movies);
+        setNewMovies(recent.movies);
+        setGenres(availableGenres);
+        setError('');
+      })
+      .catch((requestError) => {
+        if (!controller.signal.aborted) setError(requestError.message);
+      })
+      .finally(() => {
+        if (!controller.signal.aborted) setLoading(false);
+      });
 
     getHealthStatus(controller.signal)
       .then((health) => {
-        setConnection({ state: 'connected', message: health.message });
-      })
-      .catch((error) => {
         if (!controller.signal.aborted) {
-          setConnection({ state: 'disconnected', message: error.message });
+          setConnection(
+            health.database?.status === 'connected' ? 'connected' : 'disconnected',
+          );
         }
+      })
+      .catch(() => {
+        if (!controller.signal.aborted) setConnection('disconnected');
       });
 
     return () => controller.abort();
-  }, []);
+  }, [refreshKey]);
 
-  const statusStyles = {
-    loading: 'bg-amber-400/10 text-amber-200 ring-amber-200/20',
-    connected: 'bg-emerald-400/10 text-emerald-200 ring-emerald-200/20',
-    disconnected: 'bg-rose-400/10 text-rose-200 ring-rose-200/20',
-  };
+  useEffect(() => {
+    if (!user) {
+      setPersonalizedMovies([]);
+      return undefined;
+    }
+
+    const controller = new AbortController();
+    getPersonalizedRecommendations(8, controller.signal)
+      .then((result) => {
+        if (!controller.signal.aborted) {
+          setPersonalizedMovies(
+            result.data.map((item) => ({
+              ...item.movie,
+              matchScore: item.matchScore,
+              reasons: item.reasons,
+            })),
+          );
+        }
+      })
+      .catch((requestError) => {
+        if (!controller.signal.aborted) setError(requestError.message);
+      });
+
+    return () => controller.abort();
+  }, [user, personalizationVersion]);
+
+  const featuredMovies = useMemo(
+    () => selectFeaturedMovies(user, personalizedMovies, topMovies),
+    [personalizedMovies, topMovies, user],
+  );
+
+  useEffect(() => {
+    setHeroIndex(0);
+  }, [featuredMovies]);
 
   return (
-    <main className="relative flex min-h-screen items-center justify-center overflow-hidden px-6 py-16">
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-indigo-950/70 via-[#080b14] to-[#080b14]"
+    <div>
+      <CinematicHero
+        movies={featuredMovies}
+        activeIndex={heroIndex}
+        onSelect={setHeroIndex}
+        paused={heroPaused}
+        onPausedChange={setHeroPaused}
+        personalized={Boolean(user && personalizedMovies.length)}
       />
-      <section className="relative w-full max-w-3xl text-center">
-        <div className="mx-auto mb-8 flex h-16 w-16 items-center justify-center rounded-2xl border border-white/10 bg-white/5 text-amber-300 shadow-2xl shadow-indigo-950/50">
-          <Clapperboard aria-hidden="true" size={30} />
-        </div>
+      <MovieThumbnailStrip
+        movies={featuredMovies}
+        activeIndex={heroIndex % Math.max(featuredMovies.length, 1)}
+        onSelect={(index) => {
+          setHeroIndex(index);
+          setHeroPaused(true);
+        }}
+      />
 
-        <p className="mb-4 inline-flex items-center gap-2 rounded-full border border-indigo-300/15 bg-indigo-300/5 px-4 py-2 text-sm font-medium text-indigo-200">
-          <Sparkles aria-hidden="true" size={15} />
-          Your next favorite movie starts here
-        </p>
+      <div className="mx-auto flex max-w-[1480px] justify-end px-5 pt-4 sm:px-8 xl:px-10">
+        <span
+          className={`inline-flex items-center gap-2 rounded-full border px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.12em] ${
+            connection === 'connected'
+              ? 'border-emerald-300/15 bg-emerald-300/[0.05] text-emerald-100/80'
+              : connection === 'disconnected'
+                ? 'border-rose-300/15 bg-rose-300/[0.05] text-rose-100/80'
+                : 'border-white/10 bg-white/[0.03] text-slate-400'
+          }`}
+          role="status"
+          aria-live="polite"
+        >
+          <span className={`h-1.5 w-1.5 rounded-full ${
+            connection === 'connected' ? 'bg-emerald-300' : connection === 'disconnected' ? 'bg-rose-300' : 'bg-slate-500'
+          }`} />
+          {connection === 'connected' ? 'Catalog connected' : connection === 'disconnected' ? 'Catalog unavailable' : 'Connecting'}
+        </span>
+      </div>
 
-        <h1 className="text-4xl font-bold tracking-tight text-white sm:text-6xl">
-          Movie Recommendation System
-        </h1>
-        <p className="mx-auto mt-6 max-w-xl text-base leading-7 text-slate-400 sm:text-lg">
-          A little movie discovery experience is on its way. Find something
-          great to watch, one genre at a time.
-        </p>
-
-        <div className="mt-10 inline-flex max-w-full items-center gap-3 rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-left">
-          <span
-            aria-hidden="true"
-            className={`h-2.5 w-2.5 shrink-0 rounded-full ${
-              connection.state === 'connected'
-                ? 'bg-emerald-400'
-                : connection.state === 'disconnected'
-                  ? 'bg-rose-400'
-                  : 'animate-pulse bg-amber-300'
-            }`}
-          />
-          <span
-            role="status"
-            className={`rounded-full px-2.5 py-1 text-xs font-semibold ring-1 ring-inset ${statusStyles[connection.state]}`}
+      <div className="mx-auto max-w-[1480px] space-y-16 px-5 py-12 sm:px-8 sm:py-16 xl:px-10">
+        {!user && !authLoading && (
+          <motion.section
+            initial={{ opacity: 0, y: 12 }}
+            animate={{ opacity: 1, y: 0 }}
+            className="flex flex-col gap-5 rounded-3xl border border-rose-300/15 bg-gradient-to-r from-rose-950/30 to-white/[0.025] p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8"
           >
-            {connection.state === 'loading'
-              ? 'Checking'
-              : connection.state === 'connected'
-                ? 'Backend connected'
-                : 'Backend disconnected'}
-          </span>
-          <span className="truncate text-sm text-slate-400">
-            {connection.message}
-          </span>
-        </div>
+            <div>
+              <p className="eyebrow"><Sparkles size={13} /> YOUR NEXT FAVOURITE IS WAITING</p>
+              <h2 className="mt-3 text-xl font-bold text-white sm:text-2xl">Make movie night yours</h2>
+              <p className="mt-2 text-sm text-slate-400">
+                Choose your tastes to unlock personal picks, a private watchlist, and more.
+              </p>
+            </div>
+            <Link to="/register" className="button-primary shrink-0">
+              Create account <ArrowRight size={15} />
+            </Link>
+          </motion.section>
+        )}
 
-        <div className="mt-16 flex items-center justify-center gap-2 text-sm text-slate-500">
-          <Film aria-hidden="true" size={16} />
-          <span>Built for movie lovers</span>
-        </div>
-      </section>
-    </main>
+        {error && (
+          <ErrorMessage
+            message={error}
+            onRetry={() => {
+              setLoading(true);
+              setRefreshKey((key) => key + 1);
+            }}
+          />
+        )}
+
+        {user && <AuthenticatedHomeSections />}
+
+        <section>
+          <SectionHeading eyebrow="EXPLORE BY MOOD" title="Find your genre" to="/movies" action="All genres" />
+          <div className="genre-chip-grid">
+            {genres.map(({ genre, movieCount }) => (
+              <Link
+                key={genre}
+                to={`/movies?genre=${encodeURIComponent(genre)}`}
+                className="genre-chip"
+              >
+                <span className="block truncate font-semibold text-white">{genre}</span>
+                <span className="mt-1 block text-[11px] text-slate-400">
+                  {movieCount} {movieCount === 1 ? 'movie' : 'movies'}
+                </span>
+              </Link>
+            ))}
+            {!loading && genres.length === 0 && (
+              <p className="col-span-full text-sm text-slate-500">No genre data is available.</p>
+            )}
+          </div>
+        </section>
+
+        <section>
+          <SectionHeading eyebrow="THE AUDIENCE FAVORITES" title="Top rated" to="/movies?sort=rating_desc" action="Explore all" />
+          {loading ? (
+            <p role="status" className="text-sm text-slate-400">Loading the top of the list…</p>
+          ) : (
+            <MovieCarousel items={topMovies} />
+          )}
+        </section>
+
+        <section>
+          <SectionHeading eyebrow="FRESH FROM THE CATALOG" title="Recently released" to="/movies?sort=year_desc" action="See all" />
+          {loading ? (
+            <p role="status" className="text-sm text-slate-400">Finding recent releases…</p>
+          ) : (
+            <MovieCarousel items={newMovies} />
+          )}
+        </section>
+      </div>
+    </div>
   );
 }

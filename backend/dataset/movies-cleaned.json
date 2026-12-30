@@ -1,0 +1,1491 @@
+[
+  {
+    "movieId": "MOV001",
+    "title": "Dangal",
+    "genres": [
+      "Drama",
+      "Sports"
+    ],
+    "rating": 8.4,
+    "releaseYear": 2016,
+    "description": "A determined father trains his daughters to challenge \"impossible\" expectations on the wrestling mat.",
+    "posterUrl": null,
+    "language": "Hindi",
+    "duration": 161
+  },
+  {
+    "movieId": "MOV002",
+    "title": "3 Idiots",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "rating": 8.2,
+    "releaseYear": 2009,
+    "description": "Three engineering students question rigid rules, searching for purpose and friendship.",
+    "posterUrl": null,
+    "language": "Hindi",
+    "duration": 170
+  },
+  {
+    "movieId": "MOV003",
+    "title": "Lagaan",
+    "genres": [
+      "Drama",
+      "Sports",
+      "Romance"
+    ],
+    "rating": 8.1,
+    "releaseYear": 2001,
+    "description": "A village cricket team accepts an unlikely match that could change its future.",
+    "posterUrl": null,
+    "language": "Hindi",
+    "duration": 224
+  },
+  {
+    "movieId": "MOV004",
+    "title": "Zindagi Na Milegi Dobara",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Drama"
+    ],
+    "rating": 7.9,
+    "releaseYear": 2011,
+    "description": "Three old friends take a road trip that puts their fears and priorities into perspective.",
+    "posterUrl": null,
+    "language": "Hindi",
+    "duration": 153
+  },
+  {
+    "movieId": "MOV005",
+    "title": "Queen",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "rating": 7.8,
+    "releaseYear": 2013,
+    "description": "A young woman sets off alone on her planned honeymoon and discovers a new sense of independence.",
+    "posterUrl": null,
+    "language": "Hindi",
+    "duration": 146
+  },
+  {
+    "movieId": "MOV006",
+    "title": "Andhadhun",
+    "genres": [
+      "Crime",
+      "Mystery",
+      "Thriller"
+    ],
+    "rating": 8.2,
+    "releaseYear": 2018,
+    "description": "A piano player becomes entangled in a chain of crimes where appearances are unreliable.",
+    "posterUrl": null,
+    "language": "Hindi",
+    "duration": 139
+  },
+  {
+    "movieId": "MOV007",
+    "title": "Gully Boy",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "rating": 7.9,
+    "releaseYear": 2019,
+    "description": "An aspiring rapper from Mumbai turns everyday frustrations into a personal creative voice.",
+    "posterUrl": null,
+    "language": "Hindi",
+    "duration": 154
+  },
+  {
+    "movieId": "MOV008",
+    "title": "Bajrangi Bhaijaan",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Drama"
+    ],
+    "rating": 8,
+    "releaseYear": 2015,
+    "description": "A kind traveler crosses borders to reunite a lost child with her family.",
+    "posterUrl": null,
+    "language": "Hindi",
+    "duration": 163
+  },
+  {
+    "movieId": "MOV009",
+    "title": "Sholay",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "rating": 8.1,
+    "releaseYear": 1975,
+    "description": "Two hired companions take on a dangerous bandit to protect a remote village.",
+    "posterUrl": null,
+    "language": "Hindi",
+    "duration": 204
+  },
+  {
+    "movieId": "MOV010",
+    "title": "Dilwale Dulhania Le Jayenge",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "rating": 8,
+    "releaseYear": 1995,
+    "description": "Two young travelers fall in love and seek family approval for a life together.",
+    "posterUrl": null,
+    "language": "Hindi",
+    "duration": 189
+  },
+  {
+    "movieId": "MOV011",
+    "title": "Taare Zameen Par",
+    "genres": [
+      "Drama",
+      "Family"
+    ],
+    "rating": 8.3,
+    "releaseYear": 2007,
+    "description": "A thoughtful art teacher helps a struggling student find confidence in a different way of learning.",
+    "posterUrl": null,
+    "language": "Hindi",
+    "duration": 165
+  },
+  {
+    "movieId": "MOV012",
+    "title": "Swades",
+    "genres": [
+      "Drama"
+    ],
+    "rating": 8.2,
+    "releaseYear": 2004,
+    "description": "An engineer returning from abroad reconsiders where his skills could make a difference.",
+    "posterUrl": null,
+    "language": "Hindi",
+    "duration": 210
+  },
+  {
+    "movieId": "MOV013",
+    "title": "Chak De India",
+    "genres": [
+      "Drama",
+      "Sports"
+    ],
+    "rating": 8.1,
+    "releaseYear": 2007,
+    "description": "A determined coach brings a diverse women's hockey team together for a national tournament.",
+    "posterUrl": null,
+    "language": "Hindi",
+    "duration": 153
+  },
+  {
+    "movieId": "MOV014",
+    "title": "Barfi!",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "rating": 8.1,
+    "releaseYear": 2012,
+    "description": "A cheerful young man and two women build an unconventional story of affection and trust.",
+    "posterUrl": null,
+    "language": "Hindi",
+    "duration": 151
+  },
+  {
+    "movieId": "MOV015",
+    "title": "Kahaani",
+    "genres": [
+      "Mystery",
+      "Thriller"
+    ],
+    "rating": 8.1,
+    "releaseYear": 2012,
+    "description": "A visitor searches a crowded city for her missing husband while following a trail of clues.",
+    "posterUrl": null,
+    "language": "Hindi",
+    "duration": 122
+  },
+  {
+    "movieId": "MOV016",
+    "title": "Drishyam",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "rating": 8.2,
+    "releaseYear": 2015,
+    "description": "A protective father uses careful planning when a family crisis draws police attention.",
+    "posterUrl": null,
+    "language": "Hindi",
+    "duration": 163
+  },
+  {
+    "movieId": "MOV017",
+    "title": "Stree",
+    "genres": [
+      "Comedy",
+      "Horror"
+    ],
+    "rating": 7.5,
+    "releaseYear": 2018,
+    "description": "Residents of a small town confront a mysterious presence during their annual festival.",
+    "posterUrl": null,
+    "language": "Hindi",
+    "duration": 128
+  },
+  {
+    "movieId": "MOV018",
+    "title": "Tumbbad",
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Horror"
+    ],
+    "rating": 8.2,
+    "releaseYear": 2018,
+    "description": "A family secret leads one man into a decaying village and a dangerous pursuit of treasure.",
+    "posterUrl": null,
+    "language": "Hindi",
+    "duration": 104
+  },
+  {
+    "movieId": "MOV019",
+    "title": "Uri: The Surgical Strike",
+    "genres": [
+      "Action",
+      "Drama",
+      "Thriller"
+    ],
+    "rating": 8.2,
+    "releaseYear": 2019,
+    "description": "A military team prepares a high-risk mission after an attack changes its course.",
+    "posterUrl": null,
+    "language": "Hindi",
+    "duration": 138
+  },
+  {
+    "movieId": "MOV020",
+    "title": "War",
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "rating": 6.5,
+    "releaseYear": 2019,
+    "description": "An intelligence officer is assigned to track a former colleague whose motives are uncertain.",
+    "posterUrl": null,
+    "language": "Hindi",
+    "duration": 154
+  },
+  {
+    "movieId": "MOV021",
+    "title": "Pathaan",
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "rating": 5.8,
+    "releaseYear": 2023,
+    "description": "An exiled agent returns to stop a private group from carrying out a cross-border plot.",
+    "posterUrl": null,
+    "language": "Hindi",
+    "duration": 146
+  },
+  {
+    "movieId": "MOV022",
+    "title": "Jawan",
+    "genres": [
+      "Action",
+      "Drama",
+      "Thriller"
+    ],
+    "rating": 7,
+    "releaseYear": 2023,
+    "description": "A masked vigilante stages bold interventions while drawing attention to public grievances.",
+    "posterUrl": null,
+    "language": "Hindi",
+    "duration": 169
+  },
+  {
+    "movieId": "MOV023",
+    "title": "PK",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "rating": 8.1,
+    "releaseYear": 2014,
+    "description": "A curious visitor asks unusual questions that lead a city to reconsider familiar beliefs.",
+    "posterUrl": null,
+    "language": "Hindi",
+    "duration": 153
+  },
+  {
+    "movieId": "MOV024",
+    "title": "Piku",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Family"
+    ],
+    "rating": 7.6,
+    "releaseYear": 2015,
+    "description": "A practical daughter and her stubborn father take a road journey full of small negotiations.",
+    "posterUrl": null,
+    "language": "Hindi",
+    "duration": 123
+  },
+  {
+    "movieId": "MOV025",
+    "title": "Munna Bhai M.B.B.S.",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "rating": 8.1,
+    "releaseYear": 2003,
+    "description": "A streetwise man enters medical school and challenges its formal culture with compassion.",
+    "posterUrl": null,
+    "language": "Hindi",
+    "duration": 156
+  },
+  {
+    "movieId": "MOV026",
+    "title": "Rang De Basanti",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "rating": 8.1,
+    "releaseYear": 2006,
+    "description": "A documentary project encourages a group of students to examine their history and responsibilities.",
+    "posterUrl": null,
+    "language": "Hindi",
+    "duration": 167
+  },
+  {
+    "movieId": "MOV027",
+    "title": "Haider",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "rating": 8,
+    "releaseYear": 2014,
+    "description": "A student returns to a conflict-torn home seeking answers about his missing father.",
+    "posterUrl": null,
+    "language": "Hindi",
+    "duration": 160
+  },
+  {
+    "movieId": "MOV028",
+    "title": "OMG: Oh My God!",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "rating": 8.1,
+    "releaseYear": 2012,
+    "description": "A shopkeeper questions powerful institutions after an unexpected loss disrupts his business.",
+    "posterUrl": null,
+    "language": "Hindi",
+    "duration": 125
+  },
+  {
+    "movieId": "MOV029",
+    "title": "Article 15",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "rating": 8.1,
+    "releaseYear": 2019,
+    "description": "A newly assigned officer investigates a case that exposes deep divisions in a rural district.",
+    "posterUrl": null,
+    "language": "Hindi",
+    "duration": 130
+  },
+  {
+    "movieId": "MOV030",
+    "title": "Badhaai Ho",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Family"
+    ],
+    "rating": 7.9,
+    "releaseYear": 2018,
+    "description": "An adult son navigates family embarrassment and changing relationships after surprising news.",
+    "posterUrl": null,
+    "language": "Hindi",
+    "duration": 124
+  },
+  {
+    "movieId": "MOV031",
+    "title": "The Shawshank Redemption",
+    "genres": [
+      "Drama"
+    ],
+    "rating": 9.3,
+    "releaseYear": 1994,
+    "description": "An imprisoned banker builds a quiet friendship and holds on to hope through years of confinement.",
+    "posterUrl": null,
+    "language": "English",
+    "duration": 142
+  },
+  {
+    "movieId": "MOV032",
+    "title": "Inception",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "rating": 8.8,
+    "releaseYear": 2010,
+    "description": "A specialist assembles a team for a risky mission inside layered dreams.",
+    "posterUrl": null,
+    "language": "English",
+    "duration": 148
+  },
+  {
+    "movieId": "MOV033",
+    "title": "Interstellar",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "rating": 8.7,
+    "releaseYear": 2014,
+    "description": "A pilot joins a distant search for a habitable home as Earth faces a worsening crisis.",
+    "posterUrl": null,
+    "language": "English",
+    "duration": 169
+  },
+  {
+    "movieId": "MOV034",
+    "title": "The Dark Knight",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "rating": 9,
+    "releaseYear": 2008,
+    "description": "A masked protector faces a calculating criminal who tests the limits of a city.",
+    "posterUrl": null,
+    "language": "English",
+    "duration": 152
+  },
+  {
+    "movieId": "MOV035",
+    "title": "Jurassic Park",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "rating": 8.2,
+    "releaseYear": 1993,
+    "description": "A group of visitors tours a new wildlife park where the security systems begin to fail.",
+    "posterUrl": null,
+    "language": "English",
+    "duration": 127
+  },
+  {
+    "movieId": "MOV036",
+    "title": "Toy Story",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Comedy",
+      "Family",
+      "Fantasy"
+    ],
+    "rating": 8.3,
+    "releaseYear": 1995,
+    "description": "A cowboy toy and a new space ranger compete for attention before learning to cooperate.",
+    "posterUrl": null,
+    "language": "English",
+    "duration": 81
+  },
+  {
+    "movieId": "MOV037",
+    "title": "Finding Nemo",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Comedy",
+      "Family"
+    ],
+    "rating": 8.2,
+    "releaseYear": 2003,
+    "description": "A cautious fish travels across the ocean to find his adventurous missing son.",
+    "posterUrl": null,
+    "language": "English",
+    "duration": 100
+  },
+  {
+    "movieId": "MOV038",
+    "title": "Coco",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Family",
+      "Fantasy"
+    ],
+    "rating": 8.4,
+    "releaseYear": 2017,
+    "description": "A young musician enters a colorful realm of ancestors while trying to understand his family.",
+    "posterUrl": null,
+    "language": "English",
+    "duration": 105
+  },
+  {
+    "movieId": "MOV039",
+    "title": "The Matrix",
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "rating": 8.7,
+    "releaseYear": 1999,
+    "description": "A programmer discovers that his ordinary world may be an elaborate constructed reality.",
+    "posterUrl": null,
+    "language": "English",
+    "duration": 136
+  },
+  {
+    "movieId": "MOV040",
+    "title": "Mad Max: Fury Road",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "rating": 8.1,
+    "releaseYear": 2015,
+    "description": "A driver joins a daring escape across a harsh desert controlled by a tyrant.",
+    "posterUrl": null,
+    "language": "English",
+    "duration": 120
+  },
+  {
+    "movieId": "MOV041",
+    "title": "Get Out",
+    "genres": [
+      "Horror",
+      "Mystery",
+      "Thriller"
+    ],
+    "rating": 7.8,
+    "releaseYear": 2017,
+    "description": "A weekend visit to meet a partner's family takes a disturbing turn.",
+    "posterUrl": null,
+    "language": "English",
+    "duration": 104
+  },
+  {
+    "movieId": "MOV042",
+    "title": "Knives Out",
+    "genres": [
+      "Comedy",
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "rating": 7.9,
+    "releaseYear": 2019,
+    "description": "A detective interviews a wealthy family after their celebrated author dies.",
+    "posterUrl": null,
+    "language": "English",
+    "duration": 130
+  },
+  {
+    "movieId": "MOV043",
+    "title": "The Grand Budapest Hotel",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Crime",
+      "Drama"
+    ],
+    "rating": 8.1,
+    "releaseYear": 2014,
+    "description": "A hotel concierge and his young lobby assistant become caught up in a dispute over an inheritance.",
+    "posterUrl": null,
+    "language": "English",
+    "duration": 99
+  },
+  {
+    "movieId": "MOV044",
+    "title": "La La Land",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "rating": 8,
+    "releaseYear": 2016,
+    "description": "A musician and an actor pursue ambitious careers while their relationship changes over time.",
+    "posterUrl": null,
+    "language": "English",
+    "duration": 128
+  },
+  {
+    "movieId": "MOV045",
+    "title": "The Martian",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "rating": 8,
+    "releaseYear": 2015,
+    "description": "An astronaut stranded on Mars improvises ways to survive while awaiting rescue.",
+    "posterUrl": null,
+    "language": "English",
+    "duration": 144
+  },
+  {
+    "movieId": "MOV046",
+    "title": "Spider-Man: Into the Spider-Verse",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Animation",
+      "Sci-Fi"
+    ],
+    "rating": 8.4,
+    "releaseYear": 2018,
+    "description": "A teenager discovers that other masked heroes share his unusual new responsibilities.",
+    "posterUrl": null,
+    "language": "English",
+    "duration": 117
+  },
+  {
+    "movieId": "MOV047",
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
+    "rating": 8.8,
+    "releaseYear": 2001,
+    "description": "A small fellowship sets out to carry a dangerous artifact far from its maker.",
+    "posterUrl": null,
+    "language": "English",
+    "duration": 178
+  },
+  {
+    "movieId": "MOV048",
+    "title": "Harry Potter and the Philosopher's Stone",
+    "genres": [
+      "Adventure",
+      "Family",
+      "Fantasy"
+    ],
+    "rating": 7.7,
+    "releaseYear": 2001,
+    "description": "A young newcomer discovers a hidden school and a world shaped by magic.",
+    "posterUrl": null,
+    "language": "English",
+    "duration": 152
+  },
+  {
+    "movieId": "MOV049",
+    "title": "The Lion King",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Drama",
+      "Family"
+    ],
+    "rating": 8.5,
+    "releaseYear": 1994,
+    "description": "A young lion must face his past before returning to protect his home.",
+    "posterUrl": null,
+    "language": "English",
+    "duration": 88
+  },
+  {
+    "movieId": "MOV050",
+    "title": "Home Alone",
+    "genres": [
+      "Comedy",
+      "Family"
+    ],
+    "rating": 7.7,
+    "releaseYear": 1990,
+    "description": "A resourceful child protects his house after an unexpected holiday mix-up leaves him alone.",
+    "posterUrl": null,
+    "language": "English",
+    "duration": 103
+  },
+  {
+    "movieId": "MOV051",
+    "title": "The Silence of the Lambs",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Horror",
+      "Thriller"
+    ],
+    "rating": 8.6,
+    "releaseYear": 1991,
+    "description": "A trainee investigator seeks insight from an imprisoned killer while pursuing another suspect.",
+    "posterUrl": null,
+    "language": "English",
+    "duration": 118
+  },
+  {
+    "movieId": "MOV052",
+    "title": "Se7en",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
+    "rating": 8.6,
+    "releaseYear": 1995,
+    "description": "Two detectives follow a carefully staged trail of crimes through a rain-soaked city.",
+    "posterUrl": null,
+    "language": "English",
+    "duration": 127
+  },
+  {
+    "movieId": "MOV053",
+    "title": "A Quiet Place",
+    "genres": [
+      "Drama",
+      "Horror",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "rating": 7.5,
+    "releaseYear": 2018,
+    "description": "A family navigates a world where even a small sound can attract a deadly threat.",
+    "posterUrl": null,
+    "language": "English",
+    "duration": 90
+  },
+  {
+    "movieId": "MOV054",
+    "title": "Edge of Tomorrow",
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "rating": 7.9,
+    "releaseYear": 2014,
+    "description": "A reluctant soldier relives a battle and uses each repetition to change its outcome.",
+    "posterUrl": null,
+    "language": "English",
+    "duration": 113
+  },
+  {
+    "movieId": "MOV055",
+    "title": "The Avengers",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "rating": 8,
+    "releaseYear": 2012,
+    "description": "A team of heroes must put aside rivalries when a global threat arrives.",
+    "posterUrl": null,
+    "language": "English",
+    "duration": 143
+  },
+  {
+    "movieId": "MOV056",
+    "title": "The Pursuit of Happyness",
+    "genres": [
+      "Drama",
+      "Family"
+    ],
+    "rating": 8,
+    "releaseYear": 2006,
+    "description": "A father works toward a stable future for his son while facing financial hardship.",
+    "posterUrl": null,
+    "language": "English",
+    "duration": 117
+  },
+  {
+    "movieId": "MOV057",
+    "title": "Whiplash",
+    "genres": [
+      "Drama"
+    ],
+    "rating": 8.5,
+    "releaseYear": 2014,
+    "description": "An ambitious drummer and an exacting instructor push their working relationship to its limits.",
+    "posterUrl": null,
+    "language": "English",
+    "duration": 107
+  },
+  {
+    "movieId": "MOV058",
+    "title": "The Truman Show",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "rating": 8.2,
+    "releaseYear": 1998,
+    "description": "A man begins to question the carefully arranged routines surrounding his everyday life.",
+    "posterUrl": null,
+    "language": "English",
+    "duration": 103
+  },
+  {
+    "movieId": "MOV059",
+    "title": "The Princess Bride",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Fantasy",
+      "Romance"
+    ],
+    "rating": 8,
+    "releaseYear": 1987,
+    "description": "A farmhand sets out on a perilous journey to reunite with the woman he loves.",
+    "posterUrl": null,
+    "language": "English",
+    "duration": 98
+  },
+  {
+    "movieId": "MOV060",
+    "title": "Jumanji",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Family",
+      "Fantasy"
+    ],
+    "rating": 7.1,
+    "releaseYear": 1995,
+    "description": "Two children discover a board game that brings its unpredictable challenges into the real world.",
+    "posterUrl": null,
+    "language": "English",
+    "duration": 104
+  },
+  {
+    "movieId": "MOV061",
+    "title": "Anniyan",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "rating": 8.3,
+    "releaseYear": 2005,
+    "description": "A principled lawyer's search for justice takes a startling turn as a series of crimes unfolds.",
+    "posterUrl": null,
+    "language": "Tamil",
+    "duration": 181
+  },
+  {
+    "movieId": "MOV062",
+    "title": "Enthiran",
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "rating": 7.1,
+    "releaseYear": 2010,
+    "description": "A scientist's advanced robot develops unexpected feelings and challenges its creator.",
+    "posterUrl": null,
+    "language": "Tamil",
+    "duration": 177
+  },
+  {
+    "movieId": "MOV063",
+    "title": "Vikram Vedha",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "rating": 8.2,
+    "releaseYear": 2017,
+    "description": "A determined officer and a wanted man trade stories that blur the line between right and wrong.",
+    "posterUrl": null,
+    "language": "Tamil",
+    "duration": 147
+  },
+  {
+    "movieId": "MOV064",
+    "title": "96",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "rating": 8.5,
+    "releaseYear": 2018,
+    "description": "Two former classmates reconnect at a reunion and revisit feelings from their school years.",
+    "posterUrl": null,
+    "language": "Tamil",
+    "duration": 158
+  },
+  {
+    "movieId": "MOV065",
+    "title": "Kaithi",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "rating": 8.4,
+    "releaseYear": 2019,
+    "description": "A recently released prisoner helps police transport injured officers through a dangerous night.",
+    "posterUrl": null,
+    "language": "Tamil",
+    "duration": 145
+  },
+  {
+    "movieId": "MOV066",
+    "title": "Soorarai Pottru",
+    "genres": [
+      "Drama"
+    ],
+    "rating": 8.7,
+    "releaseYear": 2020,
+    "description": "A determined entrepreneur tries to make air travel accessible to ordinary people.",
+    "posterUrl": null,
+    "language": "Tamil",
+    "duration": 153
+  },
+  {
+    "movieId": "MOV067",
+    "title": "Super Deluxe",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "rating": 8.2,
+    "releaseYear": 2019,
+    "description": "Several families face unexpected choices over the course of one eventful day.",
+    "posterUrl": null,
+    "language": "Tamil",
+    "duration": 176
+  },
+  {
+    "movieId": "MOV068",
+    "title": "Jigarthanda",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Crime",
+      "Drama"
+    ],
+    "rating": 8.2,
+    "releaseYear": 2014,
+    "description": "A filmmaker researching a feared gangster finds his project heading in an unexpected direction.",
+    "posterUrl": null,
+    "language": "Tamil",
+    "duration": 170
+  },
+  {
+    "movieId": "MOV069",
+    "title": "Asuran",
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "rating": 8.4,
+    "releaseYear": 2019,
+    "description": "A father and son flee danger while confronting the pressures surrounding their rural community.",
+    "posterUrl": null,
+    "language": "Tamil",
+    "duration": 141
+  },
+  {
+    "movieId": "MOV070",
+    "title": "Ponniyin Selvan: I",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "rating": 7.6,
+    "releaseYear": 2022,
+    "description": "Courtiers and rivals navigate shifting loyalties in a kingdom facing a succession struggle.",
+    "posterUrl": null,
+    "language": "Tamil",
+    "duration": 167
+  },
+  {
+    "movieId": "MOV071",
+    "title": "Baahubali: The Beginning",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
+    "rating": 8,
+    "releaseYear": 2015,
+    "description": "A young man uncovers a royal history that draws him into a distant kingdom's conflict.",
+    "posterUrl": null,
+    "language": "Telugu",
+    "duration": 159
+  },
+  {
+    "movieId": "MOV072",
+    "title": "Baahubali 2: The Conclusion",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
+    "rating": 8.2,
+    "releaseYear": 2017,
+    "description": "A prince seeks the truth behind his father's fall and the future of their kingdom.",
+    "posterUrl": null,
+    "language": "Telugu",
+    "duration": 167
+  },
+  {
+    "movieId": "MOV073",
+    "title": "Eega",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Fantasy",
+      "Romance"
+    ],
+    "rating": 7.7,
+    "releaseYear": 2012,
+    "description": "A murdered man returns in an unexpected form to protect the woman he loves.",
+    "posterUrl": null,
+    "language": "Telugu",
+    "duration": 145
+  },
+  {
+    "movieId": "MOV074",
+    "title": "RRR",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "rating": 7.8,
+    "releaseYear": 2022,
+    "description": "Two courageous men from different paths form a powerful friendship during colonial rule.",
+    "posterUrl": null,
+    "language": "Telugu",
+    "duration": 187
+  },
+  {
+    "movieId": "MOV075",
+    "title": "Arjun Reddy",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "rating": 7.9,
+    "releaseYear": 2017,
+    "description": "A talented but impulsive surgeon struggles to rebuild his life after a painful separation.",
+    "posterUrl": null,
+    "language": "Telugu",
+    "duration": 182
+  },
+  {
+    "movieId": "MOV076",
+    "title": "Ala Vaikunthapurramuloo",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Drama"
+    ],
+    "rating": 7.3,
+    "releaseYear": 2020,
+    "description": "A young employee uncovers a family secret that reshapes his ideas about belonging.",
+    "posterUrl": null,
+    "language": "Telugu",
+    "duration": 165
+  },
+  {
+    "movieId": "MOV077",
+    "title": "Jersey",
+    "genres": [
+      "Drama",
+      "Sports"
+    ],
+    "rating": 8.5,
+    "releaseYear": 2019,
+    "description": "A former cricketer returns to the sport to fulfill a promise to his son.",
+    "posterUrl": null,
+    "language": "Telugu",
+    "duration": 157
+  },
+  {
+    "movieId": "MOV078",
+    "title": "Sita Ramam",
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Romance"
+    ],
+    "rating": 8.5,
+    "releaseYear": 2022,
+    "description": "A young woman traces an old letter to uncover the story of a soldier and his correspondent.",
+    "posterUrl": null,
+    "language": "Telugu",
+    "duration": 163
+  },
+  {
+    "movieId": "MOV079",
+    "title": "Rangasthalam",
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "rating": 8.2,
+    "releaseYear": 2018,
+    "description": "Two brothers challenge a powerful local leader in a close-knit village.",
+    "posterUrl": null,
+    "language": "Telugu",
+    "duration": 179
+  },
+  {
+    "movieId": "MOV080",
+    "title": "Magadheera",
+    "genres": [
+      "Action",
+      "Drama",
+      "Fantasy",
+      "Romance"
+    ],
+    "rating": 7.7,
+    "releaseYear": 2009,
+    "description": "A modern stunt rider experiences a bond that seems to reach across centuries.",
+    "posterUrl": null,
+    "language": "Telugu",
+    "duration": 147
+  },
+  {
+    "movieId": "MOV081",
+    "title": "Drishyam",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "rating": 8.6,
+    "releaseYear": 2013,
+    "description": "A resourceful family man tries to shield his loved ones after a sudden crisis.",
+    "posterUrl": null,
+    "language": "Malayalam",
+    "duration": 164
+  },
+  {
+    "movieId": "MOV082",
+    "title": "Bangalore Days",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "rating": 8.3,
+    "releaseYear": 2014,
+    "description": "Three cousins move to a new city and find their expectations tested by adult life.",
+    "posterUrl": null,
+    "language": "Malayalam",
+    "duration": 171
+  },
+  {
+    "movieId": "MOV083",
+    "title": "Premam",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "rating": 8.3,
+    "releaseYear": 2015,
+    "description": "A young man's experiences of love and friendship change across different stages of life.",
+    "posterUrl": null,
+    "language": "Malayalam",
+    "duration": 156
+  },
+  {
+    "movieId": "MOV084",
+    "title": "Kumbalangi Nights",
+    "genres": [
+      "Drama",
+      "Family"
+    ],
+    "rating": 8.5,
+    "releaseYear": 2019,
+    "description": "Four brothers living by the backwaters learn to rely on each other through family upheaval.",
+    "posterUrl": null,
+    "language": "Malayalam",
+    "duration": 135
+  },
+  {
+    "movieId": "MOV085",
+    "title": "Manjummel Boys",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Thriller"
+    ],
+    "rating": 8.2,
+    "releaseYear": 2024,
+    "description": "A group of friends' holiday turns into a rescue effort inside a perilous cave.",
+    "posterUrl": null,
+    "language": "Malayalam",
+    "duration": 135
+  },
+  {
+    "movieId": "MOV086",
+    "title": "Maheshinte Prathikaaram",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "rating": 8.1,
+    "releaseYear": 2016,
+    "description": "A photographer makes a personal vow after a public humiliation in his quiet hometown.",
+    "posterUrl": null,
+    "language": "Malayalam",
+    "duration": 120
+  },
+  {
+    "movieId": "MOV087",
+    "title": "Minnal Murali",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Fantasy"
+    ],
+    "rating": 7.8,
+    "releaseYear": 2021,
+    "description": "A tailor gains unusual powers and faces another unlikely hero in his village.",
+    "posterUrl": null,
+    "language": "Malayalam",
+    "duration": 158
+  },
+  {
+    "movieId": "MOV088",
+    "title": "Jana Gana Mana",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "rating": 8.3,
+    "releaseYear": 2022,
+    "description": "A campus investigation sparks a public debate and draws a lawyer into a complex case.",
+    "posterUrl": null,
+    "language": "Malayalam",
+    "duration": 162
+  },
+  {
+    "movieId": "MOV089",
+    "title": "Ustad Hotel",
+    "genres": [
+      "Drama",
+      "Family"
+    ],
+    "rating": 8.2,
+    "releaseYear": 2012,
+    "description": "A young chef returns home and finds new purpose in his grandfather's small restaurant.",
+    "posterUrl": null,
+    "language": "Malayalam",
+    "duration": 151
+  },
+  {
+    "movieId": "MOV090",
+    "title": "The Great Indian Kitchen",
+    "genres": [
+      "Drama"
+    ],
+    "rating": 8.2,
+    "releaseYear": 2021,
+    "description": "A newly married woman questions the unequal routines that shape her household.",
+    "posterUrl": null,
+    "language": "Malayalam",
+    "duration": 100
+  },
+  {
+    "movieId": "MOV091",
+    "title": "KGF: Chapter 1",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "rating": 8.2,
+    "releaseYear": 2018,
+    "description": "An ambitious outsider rises through a gold-mining empire ruled by fear.",
+    "posterUrl": null,
+    "language": "Kannada",
+    "duration": 156
+  },
+  {
+    "movieId": "MOV092",
+    "title": "KGF: Chapter 2",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "rating": 8.3,
+    "releaseYear": 2022,
+    "description": "A powerful leader faces new challengers as he tries to secure control of the gold fields.",
+    "posterUrl": null,
+    "language": "Kannada",
+    "duration": 168
+  },
+  {
+    "movieId": "MOV093",
+    "title": "Kantara",
+    "genres": [
+      "Action",
+      "Drama",
+      "Fantasy",
+      "Thriller"
+    ],
+    "rating": 8.2,
+    "releaseYear": 2022,
+    "description": "A forest community's traditions and a land dispute collide in one local man's life.",
+    "posterUrl": null,
+    "language": "Kannada",
+    "duration": 148
+  },
+  {
+    "movieId": "MOV094",
+    "title": "Lucia",
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "rating": 8.1,
+    "releaseYear": 2013,
+    "description": "A theater usher's dreams and waking life begin to overlap after he tries an unusual treatment.",
+    "posterUrl": null,
+    "language": "Kannada",
+    "duration": 136
+  },
+  {
+    "movieId": "MOV095",
+    "title": "Garuda Gamana Vrishabha Vahana",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "rating": 8.1,
+    "releaseYear": 2021,
+    "description": "Two friends rise through a coastal city's underworld as their ambitions pull them apart.",
+    "posterUrl": null,
+    "language": "Kannada",
+    "duration": 151
+  },
+  {
+    "movieId": "MOV096",
+    "title": "Dia",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "rating": 8,
+    "releaseYear": 2020,
+    "description": "A reserved student follows an unexpected connection that changes the course of her life.",
+    "posterUrl": null,
+    "language": "Kannada",
+    "duration": 137
+  },
+  {
+    "movieId": "MOV097",
+    "title": "U Turn",
+    "genres": [
+      "Mystery",
+      "Thriller"
+    ],
+    "rating": 7.5,
+    "releaseYear": 2016,
+    "description": "A reporter investigates a series of accidents linked to a rule-breaking shortcut.",
+    "posterUrl": null,
+    "language": "Kannada",
+    "duration": 120
+  },
+  {
+    "movieId": "MOV098",
+    "title": "Kirik Party",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "rating": 8,
+    "releaseYear": 2016,
+    "description": "A lively group of engineering students grows through friendship, heartbreak, and change.",
+    "posterUrl": null,
+    "language": "Kannada",
+    "duration": 164
+  },
+  {
+    "movieId": "MOV099",
+    "title": "777 Charlie",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Drama",
+      "Family"
+    ],
+    "rating": 8.7,
+    "releaseYear": 2022,
+    "description": "A solitary factory worker's routine shifts after an energetic dog enters his life.",
+    "posterUrl": null,
+    "language": "Kannada",
+    "duration": 166
+  },
+  {
+    "movieId": "MOV100",
+    "title": "Gaalipata",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "rating": 7.8,
+    "releaseYear": 2008,
+    "description": "Three friends spend time in the hills and find romance altering their easygoing plans.",
+    "posterUrl": null,
+    "language": "Kannada",
+    "duration": 150
+  }
+]

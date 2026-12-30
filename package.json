@@ -10,9 +10,15 @@
     "dev": "concurrently -k -n api,web \"npm run dev --workspace backend\" \"npm run dev --workspace frontend\"",
     "dev:backend": "npm run dev --workspace backend",
     "dev:frontend": "npm run dev --workspace frontend",
-    "build": "npm run build --workspace frontend"
+    "build": "npm run build --workspace frontend",
+    "enrich:movies:dry-run": "npm run enrich:movies:dry-run --workspace backend",
+    "enrich:movies": "npm run enrich:movies --workspace backend",
+    "lint": "eslint backend frontend --ext .js,.jsx"
   },
   "devDependencies": {
-    "concurrently": "^9.2.1"
+    "@eslint/js": "^10.0.1",
+    "concurrently": "^9.2.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1"
   }
 }

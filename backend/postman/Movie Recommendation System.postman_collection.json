@@ -1,0 +1,300 @@
+{
+  "info": {
+    "_postman_id": "b349c4fd-d8aa-4f36-ae62-7887bc858d9c",
+    "name": "Movie Recommendation System API",
+    "description": "Movie Recommendation System API. Configure baseUrl and use a test database for authentication and write requests. Postman cookies hold the HttpOnly session; obtain a CSRF token before mutation requests. No passwords or secrets are stored in this collection.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:5000"
+    },
+    {
+      "key": "movieId",
+      "value": "MOV001"
+    },
+    {
+      "key": "name",
+      "value": "Test Viewer"
+    },
+    {
+      "key": "email",
+      "value": ""
+    },
+    {
+      "key": "password",
+      "value": ""
+    },
+    {
+      "key": "csrfToken",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "Health check",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/health" }
+    },
+    {
+      "name": "Get CSRF token",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "const body = pm.response.json();",
+              "if (body.success) pm.collectionVariables.set('csrfToken', body.data.csrfToken);"
+            ]
+          }
+        }
+      ],
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/auth/csrf" }
+    },
+    {
+      "name": "Register",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "X-CSRF-Token", "value": "{{csrfToken}}" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\":\"{{name}}\",\"email\":\"{{email}}\",\"password\":\"{{password}}\"}",
+          "options": { "raw": { "language": "json" } }
+        },
+        "url": "{{baseUrl}}/api/auth/register"
+      }
+    },
+    {
+      "name": "Login",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "X-CSRF-Token", "value": "{{csrfToken}}" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"email\":\"{{email}}\",\"password\":\"{{password}}\"}",
+          "options": { "raw": { "language": "json" } }
+        },
+        "url": "{{baseUrl}}/api/auth/login"
+      }
+    },
+    {
+      "name": "Current user",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/auth/me" }
+    },
+    {
+      "name": "Update preferences",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "X-CSRF-Token", "value": "{{csrfToken}}" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"favoriteGenres\":[\"Action\",\"Sci-Fi\"],\"preferredLanguages\":[\"English\"],\"minimumRating\":7}",
+          "options": { "raw": { "language": "json" } }
+        },
+        "url": "{{baseUrl}}/api/users/preferences"
+      }
+    },
+    {
+      "name": "Get preferences",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/users/preferences" }
+    },
+    {
+      "name": "Get user activity",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/users/activity" }
+    },
+    {
+      "name": "Record movie detail view",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "X-CSRF-Token", "value": "{{csrfToken}}" }],
+        "url": "{{baseUrl}}/api/users/activity/{{movieId}}/view"
+      }
+    },
+    {
+      "name": "Like a movie",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "X-CSRF-Token", "value": "{{csrfToken}}" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"action\":\"like\"}",
+          "options": { "raw": { "language": "json" } }
+        },
+        "url": "{{baseUrl}}/api/users/interactions/{{movieId}}"
+      }
+    },
+    {
+      "name": "Remove a reaction",
+      "request": {
+        "method": "DELETE",
+        "header": [{ "key": "X-CSRF-Token", "value": "{{csrfToken}}" }],
+        "url": "{{baseUrl}}/api/users/interactions/{{movieId}}"
+      }
+    },
+    {
+      "name": "Get watchlist",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/users/watchlist" }
+    },
+    {
+      "name": "Add to watchlist",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "X-CSRF-Token", "value": "{{csrfToken}}" }],
+        "url": "{{baseUrl}}/api/users/watchlist/{{movieId}}"
+      }
+    },
+    {
+      "name": "Remove from watchlist",
+      "request": {
+        "method": "DELETE",
+        "header": [{ "key": "X-CSRF-Token", "value": "{{csrfToken}}" }],
+        "url": "{{baseUrl}}/api/users/watchlist/{{movieId}}"
+      }
+    },
+    {
+      "name": "Personalized recommendations",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/recommendations/personalized?limit=12"
+      }
+    },
+    {
+      "name": "Create personalized recommendations",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "X-CSRF-Token", "value": "{{csrfToken}}" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"limit\":12}",
+          "options": { "raw": { "language": "json" } }
+        },
+        "url": "{{baseUrl}}/api/recommendations"
+      }
+    },
+    {
+      "name": "Clear browsing history",
+      "request": {
+        "method": "DELETE",
+        "header": [{ "key": "X-CSRF-Token", "value": "{{csrfToken}}" }],
+        "url": "{{baseUrl}}/api/users/activity/views"
+      }
+    },
+    {
+      "name": "Logout",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "X-CSRF-Token", "value": "{{csrfToken}}" }],
+        "url": "{{baseUrl}}/api/auth/logout"
+      }
+    },
+    {
+      "name": "Similar movies",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/movies/{{movieId}}/similar" }
+    },
+    {
+      "name": "List movies",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/movies" }
+    },
+    {
+      "name": "Search movies",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/movies?search=avengers" }
+    },
+    {
+      "name": "Movie details",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/movies/{{movieId}}" }
+    },
+    {
+      "name": "List genres",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/movies/genres" }
+    },
+    {
+      "name": "Available filter options",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/movies/filters" }
+    },
+    {
+      "name": "Single genre",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/movies?genre=Action" }
+    },
+    {
+      "name": "Multiple genres (OR)",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/movies?genre=Action%2CSci-Fi" }
+    },
+    {
+      "name": "Multiple genres (AND)",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/movies?genre=Action%2CAdventure&genreMatch=all" }
+    },
+    {
+      "name": "Minimum rating",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/movies?minRating=8" }
+    },
+    {
+      "name": "Rating range",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/movies?minRating=7&maxRating=9" }
+    },
+    {
+      "name": "Exact release year",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/movies?year=2010" }
+    },
+    {
+      "name": "Release year range",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/movies?minYear=2000&maxYear=2020" }
+    },
+    {
+      "name": "Language",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/movies?language=Hindi" }
+    },
+    {
+      "name": "Combined filters",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/movies?search=avengers&genre=Action&minRating=7&page=1&limit=12" }
+    },
+    {
+      "name": "Sort rating descending",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/movies?sort=rating_desc" }
+    },
+    {
+      "name": "Sort rating ascending",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/movies?sort=rating_asc" }
+    },
+    {
+      "name": "Sort release year descending",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/movies?sort=year_desc" }
+    },
+    {
+      "name": "Sort release year ascending",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/movies?sort=year_asc" }
+    },
+    {
+      "name": "Sort title ascending",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/movies?sort=title_asc" }
+    },
+    {
+      "name": "Sort title descending",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/movies?sort=title_desc" }
+    },
+    {
+      "name": "Pagination",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/movies?page=2&limit=5" }
+    },
+    {
+      "name": "Invalid page",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/movies?page=0" }
+    },
+    {
+      "name": "Invalid rating range",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/movies?minRating=9&maxRating=7" }
+    },
+    {
+      "name": "Invalid year range",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/movies?minYear=2020&maxYear=2000" }
+    },
+    {
+      "name": "Unsupported sort",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/movies?sort=popularity" }
+    },
+    {
+      "name": "No matching results",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/movies?search=zzznomovie123" }
+    }
+  ]
+}

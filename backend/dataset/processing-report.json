@@ -1,0 +1,33 @@
+{
+  "processingTimestamp": "2026-12-30T04:57:21.789Z",
+  "totalInputRecords": 100,
+  "totalValidRecords": 100,
+  "totalRejectedRecords": 0,
+  "duplicateRecordCount": 0,
+  "invalidRecordCount": 0,
+  "availableGenres": [
+    "Action",
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Crime",
+    "Drama",
+    "Family",
+    "Fantasy",
+    "Horror",
+    "Mystery",
+    "Romance",
+    "Sci-Fi",
+    "Sports",
+    "Thriller"
+  ],
+  "availableLanguages": [
+    "English",
+    "Hindi",
+    "Kannada",
+    "Malayalam",
+    "Tamil",
+    "Telugu"
+  ],
+  "rejectedRecords": []
+}

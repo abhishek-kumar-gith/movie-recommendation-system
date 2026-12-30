@@ -5,16 +5,33 @@
   "type": "module",
   "scripts": {
     "dev": "nodemon src/server.js",
-    "start": "node src/server.js"
+    "start": "node src/server.js",
+    "process:dataset": "node scripts/processDataset.js",
+    "test:dataset": "node --test tests/datasetProcessing.test.js",
+    "seed:movies": "node scripts/seedMovies.js",
+    "test:model": "node --test tests/movieModel.test.js",
+    "test:search": "node --test tests/movieSearch.test.js",
+    "test:genres": "node --test tests/genreClassification.test.js",
+    "test:filters": "node --test tests/movieFilter.test.js",
+    "test:api": "node --test tests/apiHealth.test.js tests/movieSearch.test.js tests/genreClassification.test.js tests/movieFilter.test.js",
+    "test:personalization": "node --test tests/personalization.test.js tests/recommendationUtils.test.js",
+    "test:tmdb": "node --test tests/tmdbIntegration.test.js",
+    "test:all": "node --test tests/*.test.js",
+    "enrich:movies:dry-run": "node scripts/enrichMovies.js --dry-run",
+    "enrich:movies": "node scripts/enrichMovies.js"
   },
   "dependencies": {
+    "bcryptjs": "^3.0.2",
     "cors": "^2.8.5",
     "csv-parser": "^3.2.0",
     "dotenv": "^16.6.1",
     "express": "^5.1.0",
+    "express-rate-limit": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
     "mongoose": "^9.14.1"
   },
   "devDependencies": {
+    "mongodb-memory-server": "^12.1.0",
     "nodemon": "^3.1.10"
   }
 }
