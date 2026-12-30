@@ -5,7 +5,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://movie-recommendation-system-api.onrender.com/api/:path*"
+      "destination": "https://movie-recommendation-system-yh2p.onrender.com/api/:path*"
     },
     {
       "source": "/(.*)",
