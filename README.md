@@ -12,12 +12,14 @@ searches, filters, and recommends movies from a sample dataset.
   Nodemon
 - **Tools:** Git, GitHub, Postman, Visual Studio Code
 
-MongoDB and movie data are not connected or created in Phase 1.
+Phase 1 established the application foundation. Phase 2 adds the illustrative
+movie CSV at `backend/dataset/movies.csv`; the data is not yet processed,
+validated by an application script, or connected to MongoDB.
 
 ## Development roadmap
 
-1. Project initialization and folder structure
-2. Sample movie dataset creation
+1. **Project initialization and folder structure — complete**
+2. **Sample movie dataset creation — complete**
 3. Dataset processing, cleaning, and validation
 4. MongoDB connection, movie model, and database seeding
 5. Movie search API
@@ -29,6 +31,15 @@ MongoDB and movie data are not connected or created in Phase 1.
 11. Basic content-based recommendation system
 12. Final testing and documentation
 13. Optional deployment
+
+## Phase 2 dataset
+
+The sample movie catalog is in `backend/dataset/movies.csv`; its data
+limitations, column definitions, and examples are documented in
+`backend/dataset/README.md`. A separate deliberately invalid fixture for Phase
+3 validation exercises is in `backend/tests/fixtures/movies-invalid.csv`.
+Ratings and unverified metadata are illustrative sample values, not live or
+officially verified information. No movie images or paid APIs are used.
 
 ## Prerequisites
 

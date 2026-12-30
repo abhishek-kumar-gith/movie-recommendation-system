@@ -1,0 +1,101 @@
+movieId,title,genres,rating,releaseYear,description,posterUrl,language,duration
+MOV001,Dangal,"Drama|Sports",8.4,2016,"A determined father trains his daughters to challenge ""impossible"" expectations on the wrestling mat.",,Hindi,161
+MOV002,3 Idiots,"Comedy|Drama|Romance",8.2,2009,"Three engineering students question rigid rules, searching for purpose and friendship.",,Hindi,170
+MOV003,Lagaan,"Drama|Sports|Romance",8.1,2001,"A village cricket team accepts an unlikely match that could change its future.",,Hindi,224
+MOV004,Zindagi Na Milegi Dobara,"Adventure|Comedy|Drama",7.9,2011,"Three old friends take a road trip that puts their fears and priorities into perspective.",,Hindi,153
+MOV005,Queen,"Comedy|Drama",7.8,2013,"A young woman sets off alone on her planned honeymoon and discovers a new sense of independence.",,Hindi,146
+MOV006,Andhadhun,"Crime|Mystery|Thriller",8.2,2018,"A piano player becomes entangled in a chain of crimes where appearances are unreliable.",,Hindi,139
+MOV007,Gully Boy,"Drama|Romance",7.9,2019,"An aspiring rapper from Mumbai turns everyday frustrations into a personal creative voice.",,Hindi,154
+MOV008,Bajrangi Bhaijaan,"Adventure|Comedy|Drama",8.0,2015,"A kind traveler crosses borders to reunite a lost child with her family.",,Hindi,163
+MOV009,Sholay,"Action|Adventure|Drama",8.1,1975,"Two hired companions take on a dangerous bandit to protect a remote village.",,Hindi,204
+MOV010,Dilwale Dulhania Le Jayenge,"Drama|Romance",8.0,1995,"Two young travelers fall in love and seek family approval for a life together.",,Hindi,189
+MOV011,Taare Zameen Par,"Drama|Family",8.3,2007,"A thoughtful art teacher helps a struggling student find confidence in a different way of learning.",,Hindi,165
+MOV012,Swades,"Drama",8.2,2004,"An engineer returning from abroad reconsiders where his skills could make a difference.",,Hindi,210
+MOV013,Chak De India,"Drama|Sports",8.1,2007,"A determined coach brings a diverse women's hockey team together for a national tournament.",,Hindi,153
+MOV014,Barfi!,"Comedy|Drama|Romance",8.1,2012,"A cheerful young man and two women build an unconventional story of affection and trust.",,Hindi,151
+MOV015,Kahaani,"Mystery|Thriller",8.1,2012,"A visitor searches a crowded city for her missing husband while following a trail of clues.",,Hindi,122
+MOV016,Drishyam,"Crime|Drama|Thriller",8.2,2015,"A protective father uses careful planning when a family crisis draws police attention.",,Hindi,163
+MOV017,Stree,"Comedy|Horror",7.5,2018,"Residents of a small town confront a mysterious presence during their annual festival.",,Hindi,128
+MOV018,Tumbbad,"Drama|Fantasy|Horror",8.2,2018,"A family secret leads one man into a decaying village and a dangerous pursuit of treasure.",,Hindi,104
+MOV019,Uri: The Surgical Strike,"Action|Drama|Thriller",8.2,2019,"A military team prepares a high-risk mission after an attack changes its course.",,Hindi,138
+MOV020,War,"Action|Thriller",6.5,2019,"An intelligence officer is assigned to track a former colleague whose motives are uncertain.",,Hindi,154
+MOV021,Pathaan,"Action|Thriller",5.8,2023,"An exiled agent returns to stop a private group from carrying out a cross-border plot.",,Hindi,146
+MOV022,Jawan,"Action|Drama|Thriller",7.0,2023,"A masked vigilante stages bold interventions while drawing attention to public grievances.",,Hindi,169
+MOV023,PK,"Comedy|Drama|Sci-Fi",8.1,2014,"A curious visitor asks unusual questions that lead a city to reconsider familiar beliefs.",,Hindi,153
+MOV024,Piku,"Comedy|Drama|Family",7.6,2015,"A practical daughter and her stubborn father take a road journey full of small negotiations.",,Hindi,123
+MOV025,Munna Bhai M.B.B.S.,"Comedy|Drama",8.1,2003,"A streetwise man enters medical school and challenges its formal culture with compassion.",,Hindi,156
+MOV026,Rang De Basanti,"Comedy|Drama",8.1,2006,"A documentary project encourages a group of students to examine their history and responsibilities.",,Hindi,167
+MOV027,Haider,"Crime|Drama|Mystery",8.0,2014,"A student returns to a conflict-torn home seeking answers about his missing father.",,Hindi,160
+MOV028,OMG: Oh My God!,"Comedy|Drama",8.1,2012,"A shopkeeper questions powerful institutions after an unexpected loss disrupts his business.",,Hindi,125
+MOV029,Article 15,"Crime|Drama|Thriller",8.1,2019,"A newly assigned officer investigates a case that exposes deep divisions in a rural district.",,Hindi,130
+MOV030,Badhaai Ho,"Comedy|Drama|Family",7.9,2018,"An adult son navigates family embarrassment and changing relationships after surprising news.",,Hindi,124
+MOV031,The Shawshank Redemption,"Drama",9.3,1994,"An imprisoned banker builds a quiet friendship and holds on to hope through years of confinement.",,English,142
+MOV032,Inception,"Action|Adventure|Sci-Fi|Thriller",8.8,2010,"A specialist assembles a team for a risky mission inside layered dreams.",,English,148
+MOV033,Interstellar,"Adventure|Drama|Sci-Fi",8.7,2014,"A pilot joins a distant search for a habitable home as Earth faces a worsening crisis.",,English,169
+MOV034,The Dark Knight,"Action|Crime|Drama|Thriller",9.0,2008,"A masked protector faces a calculating criminal who tests the limits of a city.",,English,152
+MOV035,Jurassic Park,"Action|Adventure|Sci-Fi",8.2,1993,"A group of visitors tours a new wildlife park where the security systems begin to fail.",,English,127
+MOV036,Toy Story,"Adventure|Animation|Comedy|Family|Fantasy",8.3,1995,"A cowboy toy and a new space ranger compete for attention before learning to cooperate.",,English,81
+MOV037,Finding Nemo,"Adventure|Animation|Comedy|Family",8.2,2003,"A cautious fish travels across the ocean to find his adventurous missing son.",,English,100
+MOV038,Coco,"Adventure|Animation|Family|Fantasy",8.4,2017,"A young musician enters a colorful realm of ancestors while trying to understand his family.",,English,105
+MOV039,The Matrix,"Action|Sci-Fi",8.7,1999,"A programmer discovers that his ordinary world may be an elaborate constructed reality.",,English,136
+MOV040,Mad Max: Fury Road,"Action|Adventure|Sci-Fi|Thriller",8.1,2015,"A driver joins a daring escape across a harsh desert controlled by a tyrant.",,English,120
+MOV041,Get Out,"Horror|Mystery|Thriller",7.8,2017,"A weekend visit to meet a partner's family takes a disturbing turn.",,English,104
+MOV042,Knives Out,"Comedy|Crime|Drama|Mystery",7.9,2019,"A detective interviews a wealthy family after their celebrated author dies.",,English,130
+MOV043,The Grand Budapest Hotel,"Adventure|Comedy|Crime|Drama",8.1,2014,"A hotel concierge and his young lobby assistant become caught up in a dispute over an inheritance.",,English,99
+MOV044,La La Land,"Comedy|Drama|Romance",8.0,2016,"A musician and an actor pursue ambitious careers while their relationship changes over time.",,English,128
+MOV045,The Martian,"Adventure|Drama|Sci-Fi",8.0,2015,"An astronaut stranded on Mars improvises ways to survive while awaiting rescue.",,English,144
+MOV046,"Spider-Man: Into the Spider-Verse","Action|Adventure|Animation|Sci-Fi",8.4,2018,"A teenager discovers that other masked heroes share his unusual new responsibilities.",,English,117
+MOV047,The Lord of the Rings: The Fellowship of the Ring,"Action|Adventure|Drama|Fantasy",8.8,2001,"A small fellowship sets out to carry a dangerous artifact far from its maker.",,English,178
+MOV048,Harry Potter and the Philosopher's Stone,"Adventure|Family|Fantasy",7.7,2001,"A young newcomer discovers a hidden school and a world shaped by magic.",,English,152
+MOV049,The Lion King,"Adventure|Animation|Drama|Family",8.5,1994,"A young lion must face his past before returning to protect his home.",,English,88
+MOV050,Home Alone,"Comedy|Family",7.7,1990,"A resourceful child protects his house after an unexpected holiday mix-up leaves him alone.",,English,103
+MOV051,The Silence of the Lambs,"Crime|Drama|Horror|Thriller",8.6,1991,"A trainee investigator seeks insight from an imprisoned killer while pursuing another suspect.",,English,118
+MOV052,Se7en,"Crime|Drama|Mystery|Thriller",8.6,1995,"Two detectives follow a carefully staged trail of crimes through a rain-soaked city.",,English,127
+MOV053,A Quiet Place,"Drama|Horror|Sci-Fi|Thriller",7.5,2018,"A family navigates a world where even a small sound can attract a deadly threat.",,English,90
+MOV054,Edge of Tomorrow,"Action|Sci-Fi",7.9,2014,"A reluctant soldier relives a battle and uses each repetition to change its outcome.",,English,113
+MOV055,The Avengers,"Action|Adventure|Sci-Fi",8.0,2012,"A team of heroes must put aside rivalries when a global threat arrives.",,English,143
+MOV056,The Pursuit of Happyness,"Drama|Family",8.0,2006,"A father works toward a stable future for his son while facing financial hardship.",,English,117
+MOV057,Whiplash,"Drama",8.5,2014,"An ambitious drummer and an exacting instructor push their working relationship to its limits.",,English,107
+MOV058,The Truman Show,"Comedy|Drama|Sci-Fi",8.2,1998,"A man begins to question the carefully arranged routines surrounding his everyday life.",,English,103
+MOV059,The Princess Bride,"Adventure|Comedy|Fantasy|Romance",8.0,1987,"A farmhand sets out on a perilous journey to reunite with the woman he loves.",,English,98
+MOV060,Jumanji,"Adventure|Comedy|Family|Fantasy",7.1,1995,"Two children discover a board game that brings its unpredictable challenges into the real world.",,English,104
+MOV061,Anniyan,"Action|Crime|Drama|Thriller",8.3,2005,"A principled lawyer's search for justice takes a startling turn as a series of crimes unfolds.",,Tamil,181
+MOV062,Enthiran,"Action|Sci-Fi",7.1,2010,"A scientist's advanced robot develops unexpected feelings and challenges its creator.",,Tamil,177
+MOV063,Vikram Vedha,"Action|Crime|Thriller",8.2,2017,"A determined officer and a wanted man trade stories that blur the line between right and wrong.",,Tamil,147
+MOV064,96,"Drama|Romance",8.5,2018,"Two former classmates reconnect at a reunion and revisit feelings from their school years.",,Tamil,158
+MOV065,Kaithi,"Action|Crime|Thriller",8.4,2019,"A recently released prisoner helps police transport injured officers through a dangerous night.",,Tamil,145
+MOV066,Soorarai Pottru,"Drama",8.7,2020,"A determined entrepreneur tries to make air travel accessible to ordinary people.",,Tamil,153
+MOV067,Super Deluxe,"Crime|Drama|Thriller",8.2,2019,"Several families face unexpected choices over the course of one eventful day.",,Tamil,176
+MOV068,Jigarthanda,"Action|Comedy|Crime|Drama",8.2,2014,"A filmmaker researching a feared gangster finds his project heading in an unexpected direction.",,Tamil,170
+MOV069,Asuran,"Action|Drama",8.4,2019,"A father and son flee danger while confronting the pressures surrounding their rural community.",,Tamil,141
+MOV070,Ponniyin Selvan: I,"Action|Adventure|Drama",7.6,2022,"Courtiers and rivals navigate shifting loyalties in a kingdom facing a succession struggle.",,Tamil,167
+MOV071,Baahubali: The Beginning,"Action|Adventure|Drama|Fantasy",8.0,2015,"A young man uncovers a royal history that draws him into a distant kingdom's conflict.",,Telugu,159
+MOV072,Baahubali 2: The Conclusion,"Action|Adventure|Drama|Fantasy",8.2,2017,"A prince seeks the truth behind his father's fall and the future of their kingdom.",,Telugu,167
+MOV073,Eega,"Action|Comedy|Fantasy|Romance",7.7,2012,"A murdered man returns in an unexpected form to protect the woman he loves.",,Telugu,145
+MOV074,RRR,"Action|Adventure|Drama",7.8,2022,"Two courageous men from different paths form a powerful friendship during colonial rule.",,Telugu,187
+MOV075,Arjun Reddy,"Drama|Romance",7.9,2017,"A talented but impulsive surgeon struggles to rebuild his life after a painful separation.",,Telugu,182
+MOV076,Ala Vaikunthapurramuloo,"Action|Comedy|Drama",7.3,2020,"A young employee uncovers a family secret that reshapes his ideas about belonging.",,Telugu,165
+MOV077,Jersey,"Drama|Sports",8.5,2019,"A former cricketer returns to the sport to fulfill a promise to his son.",,Telugu,157
+MOV078,Sita Ramam,"Drama|Mystery|Romance",8.5,2022,"A young woman traces an old letter to uncover the story of a soldier and his correspondent.",,Telugu,163
+MOV079,Rangasthalam,"Action|Drama",8.2,2018,"Two brothers challenge a powerful local leader in a close-knit village.",,Telugu,179
+MOV080,Magadheera,"Action|Drama|Fantasy|Romance",7.7,2009,"A modern stunt rider experiences a bond that seems to reach across centuries.",,Telugu,147
+MOV081,Drishyam,"Crime|Drama|Thriller",8.6,2013,"A resourceful family man tries to shield his loved ones after a sudden crisis.",,Malayalam,164
+MOV082,Bangalore Days,"Comedy|Drama|Romance",8.3,2014,"Three cousins move to a new city and find their expectations tested by adult life.",,Malayalam,171
+MOV083,Premam,"Comedy|Drama|Romance",8.3,2015,"A young man's experiences of love and friendship change across different stages of life.",,Malayalam,156
+MOV084,Kumbalangi Nights,"Drama|Family",8.5,2019,"Four brothers living by the backwaters learn to rely on each other through family upheaval.",,Malayalam,135
+MOV085,Manjummel Boys,"Adventure|Drama|Thriller",8.2,2024,"A group of friends' holiday turns into a rescue effort inside a perilous cave.",,Malayalam,135
+MOV086,Maheshinte Prathikaaram,"Comedy|Drama|Romance",8.1,2016,"A photographer makes a personal vow after a public humiliation in his quiet hometown.",,Malayalam,120
+MOV087,Minnal Murali,"Action|Comedy|Fantasy",7.8,2021,"A tailor gains unusual powers and faces another unlikely hero in his village.",,Malayalam,158
+MOV088,Jana Gana Mana,"Crime|Drama|Thriller",8.3,2022,"A campus investigation sparks a public debate and draws a lawyer into a complex case.",,Malayalam,162
+MOV089,Ustad Hotel,"Drama|Family",8.2,2012,"A young chef returns home and finds new purpose in his grandfather's small restaurant.",,Malayalam,151
+MOV090,The Great Indian Kitchen,"Drama",8.2,2021,"A newly married woman questions the unequal routines that shape her household.",,Malayalam,100
+MOV091,KGF: Chapter 1,"Action|Crime|Drama",8.2,2018,"An ambitious outsider rises through a gold-mining empire ruled by fear.",,Kannada,156
+MOV092,KGF: Chapter 2,"Action|Crime|Drama",8.3,2022,"A powerful leader faces new challengers as he tries to secure control of the gold fields.",,Kannada,168
+MOV093,Kantara,"Action|Drama|Fantasy|Thriller",8.2,2022,"A forest community's traditions and a land dispute collide in one local man's life.",,Kannada,148
+MOV094,Lucia,"Drama|Mystery|Sci-Fi|Thriller",8.1,2013,"A theater usher's dreams and waking life begin to overlap after he tries an unusual treatment.",,Kannada,136
+MOV095,Garuda Gamana Vrishabha Vahana,"Action|Crime|Drama",8.1,2021,"Two friends rise through a coastal city's underworld as their ambitions pull them apart.",,Kannada,151
+MOV096,Dia,"Drama|Romance",8.0,2020,"A reserved student follows an unexpected connection that changes the course of her life.",,Kannada,137
+MOV097,U Turn,"Mystery|Thriller",7.5,2016,"A reporter investigates a series of accidents linked to a rule-breaking shortcut.",,Kannada,120
+MOV098,Kirik Party,"Comedy|Drama|Romance",8.0,2016,"A lively group of engineering students grows through friendship, heartbreak, and change.",,Kannada,164
+MOV099,777 Charlie,"Adventure|Comedy|Drama|Family",8.7,2022,"A solitary factory worker's routine shifts after an energetic dog enters his life.",,Kannada,166
+MOV100,Gaalipata,"Comedy|Drama|Romance",7.8,2008,"Three friends spend time in the hills and find romance altering their easygoing plans.",,Kannada,150

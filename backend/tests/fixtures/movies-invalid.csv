@@ -1,0 +1,10 @@
+movieId,title,genres,rating,releaseYear,description,posterUrl,language,duration
+BAD001,Valid Shape,"Drama|Comedy",7.5,2020,"Valid-looking control row.",,English,110
+BAD001,Duplicate Identifier,"Action|Drama",6.8,2019,"Reuses the first row's movie ID.",,Hindi,125
+BAD002,,"Drama",7.1,2018,"The title is intentionally missing.",,Tamil,130
+BAD003,Rating Out Of Range,"Action|Thriller",11.2,2021,"The rating is above the permitted maximum.",,English,118
+BAD004,Lowercase Genre,"action|Comedy",6.4,2022,"Genre capitalization is intentionally inconsistent.",,Telugu,140
+ BAD005 , Whitespace Around Values ,"Drama | Romance ",7.0, 2020 ,"Several text and numeric fields contain extra whitespace.",, Kannada , 122
+BAD006,Invalid Release Year,"Mystery",not-a-rating,twenty twenty,"Both rating and release year are intentionally nonnumeric.",,Malayalam,unknown
+BAD007,Missing Required Values,"",,,"Rating, year, genre, language, and duration are missing.",,, 
+BAD008,Missing Columns,"Comedy",5.5,2017,"This row intentionally has fewer fields than the header.",,
